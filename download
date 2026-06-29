@@ -1,0 +1,12 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+ 
+# Environment variables / API credentials — never commit these
+.Renviron
+ 
+# Knitted output
+*.pdf
+*.html
+*.log
